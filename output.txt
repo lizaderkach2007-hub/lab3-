@@ -1,0 +1,8 @@
+C:\Users\lizad\PycharmProjects\derkach_2.3.1\.venv\Scripts\python.exe "C:\Users\lizad\OneDrive\Рабочий стол\ооп\lab_3\main.py" 
+Файл            | Найбільша фігура          | Міра (V/S)     
+-----------------------------------------------------------------
+input01.txt     | Ball                      | 65449.85
+input02.txt     | Circle                    | 7853.98
+input03.txt     | RectangularParallelepiped | 125000.00
+
+Process finished with exit code 0

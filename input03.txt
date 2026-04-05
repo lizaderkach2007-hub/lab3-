@@ -1,0 +1,2 @@
+RectangularParallelepiped 50 50 50
+Cone 5 10
